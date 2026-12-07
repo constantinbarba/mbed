@@ -1,3 +1,6 @@
 [submodule "_Mbed-OS_Versions/mbed-os"]
 	path = projects/_Mbed-OS_Versions/mbed-os_7.0.0
 	url = https://github.com/mbed-ce/mbed-os.git
+[submodule "projects/_Mbed-OS_Versions/mbed-os_7.1.0"]
+	path = projects/_Mbed-OS_Versions/mbed-os_7.1.0
+	url = https://github.com/mbed-ce/mbed-os.git
